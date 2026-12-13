@@ -26,7 +26,7 @@ const css = `
   @keyframes elephant-jump {
     0%, 100% { transform: translateY(0) rotateY(-20deg) scale(1.08, 0.9); }
     20% { transform: translateY(0) rotateY(-20deg) scale(1, 1); }
-    50% { transform: translateY(-120px) rotateY(20deg) scale(0.95, 1.05); }
+    50% { transform: translateY(-160px) rotateY(20deg) scale(0.95, 1.05); }
     80% { transform: translateY(0) rotateY(-10deg) scale(1, 1); }
   }
   @keyframes elephant-shadow {
