@@ -24,10 +24,10 @@ const css = `
     animation: elephant-puff 0.9s ease-out forwards;
   }
   @keyframes elephant-jump {
-    0%, 100% { transform: translateY(0) rotateY(-20deg) scale(1.08, 0.9); }
-    20% { transform: translateY(0) rotateY(-20deg) scale(1, 1); }
-    50% { transform: translateY(-240px) rotateY(20deg) scale(0.95, 1.05); }
-    80% { transform: translateY(0) rotateY(-10deg) scale(1, 1); }
+    0%, 100% { transform: translate(0, 0) rotateY(-20deg) scale(1.08, 0.9); }
+    20% { transform: translate(0, 0) rotateY(-20deg) scale(1, 1); }
+    50% { transform: translate(-200px, -240px) rotateY(20deg) scale(0.95, 1.05); }
+    80% { transform: translate(0, 0) rotateY(-10deg) scale(1, 1); }
   }
   @keyframes elephant-shadow {
     0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.35; }
