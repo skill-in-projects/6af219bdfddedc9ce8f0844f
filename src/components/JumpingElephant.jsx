@@ -26,7 +26,7 @@ const css = `
   @keyframes elephant-jump {
     0%, 100% { transform: translateY(0) rotateY(-20deg) scale(1.08, 0.9); }
     20% { transform: translateY(0) rotateY(-20deg) scale(1, 1); }
-    50% { transform: translateY(-160px) rotateY(20deg) scale(0.95, 1.05); }
+    50% { transform: translateY(-240px) rotateY(20deg) scale(0.95, 1.05); }
     80% { transform: translateY(0) rotateY(-10deg) scale(1, 1); }
   }
   @keyframes elephant-shadow {
@@ -205,15 +205,15 @@ export default function JumpingElephant({ onPuffClick, look = DEFAULT_LOOK, boun
         style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d' }}
       >
         {farts > 0 ? <span key={farts} className="elephant-puff" /> : null}
-        <Block x={0} y={-40} z={0} w={200} h={120} d={120} color={skin} />
-        <Block x={-125} y={-95} z={0} w={90} h={90} d={90} color={skin} />
+        <Block x={0} y={-40} z={0} w={210} h={150} d={160} color={skin} />
+        <Block x={-125} y={-95} z={0} w={100} h={100} d={100} color={skin} />
         <Block x={-175} y={-35} z={0} w={28} h={50} d={28} color={skin} />
         <Block x={-188} y={20} z={0} w={26} h={45} d={26} color={skin} />
         <Block x={-178} y={72} z={0} w={24} h={30} d={24} color={skin} />
-        <Block x={-75} y={70} z={35} w={34} h={100} d={34} color={skin} />
-        <Block x={-75} y={70} z={-35} w={34} h={100} d={34} color={skin} />
-        <Block x={75} y={70} z={35} w={34} h={100} d={34} color={skin} />
-        <Block x={75} y={70} z={-35} w={34} h={100} d={34} color={skin} />
+        <Block x={-80} y={70} z={40} w={46} h={100} d={46} color={skin} />
+        <Block x={-80} y={70} z={-40} w={46} h={100} d={46} color={skin} />
+        <Block x={80} y={70} z={40} w={46} h={100} d={46} color={skin} />
+        <Block x={80} y={70} z={-40} w={46} h={100} d={46} color={skin} />
         <Block x={-118} y={-100} z={50} w={8} h={70} d={50} color={skin} />
         <Block x={-118} y={-100} z={-50} w={8} h={70} d={50} color={skin} />
         <Block x={112} y={-60} z={0} w={10} h={60} d={10} color={skin} />
